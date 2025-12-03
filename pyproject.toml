@@ -1,0 +1,25 @@
+[project]
+name = "MoCCa_Migration"
+version = "0.1.0"
+description = "Extract structured product data from PPT files into Excel"
+authors = [
+  { name = "Malina-Teodora Dumitrescu", email = "your.email@bosch.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+  "python-pptx",
+  "pytesseract",
+  "Pillow",
+  "openpyxl",
+  "openai",
+  "python-dotenv",
+  "fastapi",
+  "uvicorn[standard]",
+  "python-multipart",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+ppt-extractor = "ppt_extractor.cli.main:main"
