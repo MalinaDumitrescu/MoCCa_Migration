@@ -3,7 +3,7 @@ name = "MoCCa_Migration"
 version = "0.1.0"
 description = "Extract structured product data from PPT files into Excel"
 authors = [
-  { name = "Malina-Teodora Dumitrescu", email = "your.email@bosch.com" }
+  { name = "Malina-Teodora Dumitrescu", email = "fixed-term.Malina-Teodora.Dumitrescu@ro.bosch.com" }
 ]
 requires-python = ">=3.10"
 dependencies = [
