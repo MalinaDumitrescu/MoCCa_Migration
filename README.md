@@ -146,25 +146,15 @@ http://localhost:5173/
 4. Upload PPT/PPTX Files
 
 ### The application will:
-
-- Save files into data/input_ppt/
-
-- Extract slide text
-
-- Perform OCR on images
-
-- Send content to the AI model
-
-- Append structured rows into the Excel output
-
-5. View the Generated Excel File
-
+```text
+- Save files into data/input_ppt/ -> Extract slide text -> Perform OCR on images -> Send content to the AI model -> Append structured rows into the Excel output -> View the Generated Excel File
+````
 The output file is created at:
 ```text
 data/output/products_output.xlsx
 ```
 
-### ! You can also request the path via the UI by clicking Show Excel Location !
+### !!! You can also request the path via the UI by clicking Show Excel Location !!!
 
 - File Locations
 - Purpose	Path
@@ -183,7 +173,7 @@ ppt-extractor = "ppt_extractor.cli.main:main"
 ```text
 ppt-extractor --input-folder data/input_ppt
 ```
-## Security Considerations
+## !!! Security Considerations !!!
 
 - Tesseract OCR runs locally; no slide images are uploaded externally
 
@@ -195,7 +185,7 @@ ppt-extractor --input-folder data/input_ppt
 
 - Logs should not contain sensitive slide content
 
-## Potential Improvements
+## !!! Potential Improvements !!!
 
 - Dockerization
 
